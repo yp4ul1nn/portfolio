@@ -11,6 +11,10 @@ body {
     line-height: 1.6;
 }
 
+main {
+    padding-top: 80px;
+}
+
 section {
     max-width: 900px;
     margin: 0 auto;
@@ -36,11 +40,11 @@ header h1 {
     color: #38bdf8;
 }
 
-nav a{
+nav a {
     color: #cbd5f5;
     margin-left: 20px;
     text-decoration: none;
-    font-size: 0,9rem;
+    font-size: 0.9rem;
     transition: 0.3s;
 }
 
@@ -57,7 +61,8 @@ nav a:hover {
     color: #94a3b8;
 }
 
-#prjetos h2 {
+
+#projetos h2 {
     margin-bottom: 20px;
 }
 
@@ -85,9 +90,25 @@ nav a:hover {
     color: #94a3b8;
 }
 
-#contato p {
+
+#habilidades ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#habilidades li {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 4px solid #38bdf8;
+}
+
+
+#contatos p {
     color: #94a3b8;
 }
+
 
 footer {
     text-align: center;
@@ -97,13 +118,15 @@ footer {
     color: #64748b;
 }
 
+
 @media (max-width: 600px) {
     header {
         flex-direction: column;
+        gap: 10px;
     }
 
     nav a {
-        margin: 0;
+        margin: 0 10px;
     }
 
     section {
